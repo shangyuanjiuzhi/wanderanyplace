@@ -501,7 +501,39 @@ const attractionsDict = {
   "二郎山喇叭河": "html/6.sichuan/6.5 yaan/6.5.4 yaan-Erlang-Mountain.html",
   "Dongla Mountain Grand Canyon": "html/6.sichuan/6.5 yaan/6.5.5 yaan-Dongla-Mountain.html",
   "Dongla Mountain": "html/6.sichuan/6.5 yaan/6.5.5 yaan-Dongla-Mountain.html",
-  "东拉山大峡谷": "html/6.sichuan/6.5 yaan/6.5.5 yaan-Dongla-Mountain.html"
+  "东拉山大峡谷": "html/6.sichuan/6.5 yaan/6.5.5 yaan-Dongla-Mountain.html",
+
+  // 甘孜州景点 (6.6.x)
+  "Ganzi": "html/6.sichuan/6.6 ganzi/6.6 ganzi-attraction.html",
+  "Ganzi Prefecture": "html/6.sichuan/6.6 ganzi/6.6 ganzi-attraction.html",
+  "Ganzi Attractions": "html/6.sichuan/6.6 ganzi/6.6 ganzi-attraction.html",
+  "甘孜": "html/6.sichuan/6.6 ganzi/6.6 ganzi-attraction.html",
+  "甘孜州": "html/6.sichuan/6.6 ganzi/6.6 ganzi-attraction.html",
+  "甘孜景点": "html/6.sichuan/6.6 ganzi/6.6 ganzi-attraction.html",
+  "Daocheng Yading": "html/6.sichuan/6.6 ganzi/6.6.2 ganzi-Daocheng-Yading.html",
+  "Yading": "html/6.sichuan/6.6 ganzi/6.6.2 ganzi-Daocheng-Yading.html",
+  "稻城亚丁": "html/6.sichuan/6.6 ganzi/6.6.2 ganzi-Daocheng-Yading.html",
+  "亚丁": "html/6.sichuan/6.6 ganzi/6.6.2 ganzi-Daocheng-Yading.html",
+  "Hailuogou": "html/6.sichuan/6.6 ganzi/6.6.3 ganzi-Hailuogou.html",
+  "Hailuogou Glacier Park": "html/6.sichuan/6.6 ganzi/6.6.3 ganzi-Hailuogou.html",
+  "海螺沟": "html/6.sichuan/6.6 ganzi/6.6.3 ganzi-Hailuogou.html",
+  "Mosha Park": "html/6.sichuan/6.6 ganzi/6.6.5 ganzi-Moshi-Park.html",
+  "Moshi Park": "html/6.sichuan/6.6 ganzi/6.6.5 ganzi-Moshi-Park.html",
+  "Ink Stone Park": "html/6.sichuan/6.6 ganzi/6.6.5 ganzi-Moshi-Park.html",
+  "墨石公园": "html/6.sichuan/6.6 ganzi/6.6.5 ganzi-Moshi-Park.html",
+  "Honghai Lake": "html/6.sichuan/6.6 ganzi/6.6.6 ganzi-Honghaizi.html",
+  "Honghaizi": "html/6.sichuan/6.6 ganzi/6.6.6 ganzi-Honghaizi.html",
+  "Red Sea Lake": "html/6.sichuan/6.6 ganzi/6.6.6 ganzi-Honghaizi.html",
+  "红海子": "html/6.sichuan/6.6 ganzi/6.6.6 ganzi-Honghaizi.html",
+  "Yala Snow Mountain": "html/6.sichuan/6.6 ganzi/6.6.7 ganzi-Yala-Snow.html",
+  "Yala Mountain": "html/6.sichuan/6.6 ganzi/6.6.7 ganzi-Yala-Snow.html",
+  "雅拉雪山": "html/6.sichuan/6.6 ganzi/6.6.7 ganzi-Yala-Snow.html",
+  "Yuzixi": "html/6.sichuan/6.6 ganzi/6.6.8 ganzi-Yuzixi.html",
+  "Yuzixi Starry Camp": "html/6.sichuan/6.6 ganzi/6.6.8 ganzi-Yuzixi.html",
+  "鱼子西": "html/6.sichuan/6.6 ganzi/6.6.8 ganzi-Yuzixi.html",
+  "Jiagenba": "html/6.sichuan/6.6 ganzi/6.6.9 ganzi-Jiagenba.html",
+  "Jiagenba Village": "html/6.sichuan/6.6 ganzi/6.6.9 ganzi-Jiagenba.html",
+  "甲根坝": "html/6.sichuan/6.6 ganzi/6.6.9 ganzi-Jiagenba.html"
 };
 
 
