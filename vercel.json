@@ -2,7 +2,14 @@
   "redirects": [
     { "source": "/(.*)", "destination": "https://www.wanderanyplace.com/$1", "permanent": true, "has": [{ "type": "host", "value": "wanderanyplace.com" }] },
     { "source": "/travel-guides/(.*)", "destination": "/html/travel-guides/$1", "permanent": true },
-    { "source": "/2\\.(.*)\\.html", "destination": "/html/2.$1.html", "permanent": true }
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/2\\.(.*)\\.html", "destination": "/html/2.$1.html", "permanent": true },
+    { "source": "/([3-9]\\..*)", "destination": "/html/$1", "permanent": true },
+    { "source": "/html/5\\.xian/(.*)", "destination": "/html/5.shaanxi/5.1%20xian/$1", "permanent": true },
+    { "source": "/html/5\\.shaanxi/5\\.4%20xiangyang/(.*)", "destination": "/html/5.shaanxi/5.4%20xianyang/$1", "permanent": true },
+    { "source": "/html/3\\.beijing/html/(.*)", "destination": "/html/$1", "permanent": true },
+    { "source": "/html/2\\.AITour%20Guide%202\\.html", "destination": "/html/2.AITour%20Guide.html", "permanent": true },
+    { "source": "/2\\.AITour%20Guide%202\\.html", "destination": "/html/2.AITour%20Guide.html", "permanent": true }
   ],
   "rewrites": [
     { "source": "/api/posts/(.*)", "destination": "/api/route.js" },
